@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2 id="a"></h2>
+    <h2 id="b"></h2>
+    <h2 id="c"></h2>
+    <h2 id="d"></h2>
+    <h2 id="e"></h2>
+    <h2 id="f"></h2>
+    <h2 id="g"></h2>
+    <h2 id="h"></h2>
+    <h2 id="j"></h2>
+    <h2 id="k"></h2>
+
+    <script>
+        const a = document.getElementById('a')
+        const b = document.getElementById('b')
+        const c = document.getElementById('c')
+        const d = document.getElementById('d')
+        const e = document.getElementById('e')
+        const f = document.getElementById('f')
+        const g = document.getElementById('g')
+        const h = document.getElementById('h')
+        const j = document.getElementById('j')
+        const k = document.getElementById('k')
+
+        const obj1 = {
+            name: 'jala',
+            age: 19
+        }
+        if (obj1.age >= 18) a.innerHTML = obj1.name + ' boyukdur'
+        else a.innerHTML = 'kicikdir'
+
+        const obj2 = {
+            mehsul: 'laptop',
+            qiymet: 1800
+        }
+        if (obj2.qiymet >= 1000) b.innerHTML = obj2.mehsul + ' bahalidir'
+        else b.innerHTML = 'ucuzdur'
+
+        const obj3 = {
+            student: 'Rovsana',
+            bal: 100
+        }
+        if (obj3.bal >= 60) c.innerHTML = obj3.student + ' kecdinn'
+        else c.innerHTML = obj3.student + ' kesildin'
+
+        const obj4 = {
+            tempratur: 32
+        }
+        if (obj4.tempratur > 30) d.innerHTML = 'istidi soyuq yere kec'
+        else d.innerHTML = 'hava normaldi ne isteyirsen onu ele'
+
+        const obj5 = {
+            user: 'admin123',
+            rol: 'admin'
+        }
+        e.innerHTML = obj5.rol == 'admin' ? obj5.user + ' admindi' : obj5.user + ' admin deyil'
+
+        const obj6 = {
+            masin: 'Porse',
+            year: 2026
+        }
+        f.innerHTML = new Date().getFullYear() - obj6.year >= 10 ? obj6.masin + ' kohnedi' : obj6.masin + ' yenidi'
+
+        const obj7 = {
+            balans: 100000
+        }
+        g.innerHTML = obj7.balans > 0 ? 'balansda ' + obj7.balans + ' azn var' : 'balans 0 dir'
+
+        const obj8 = {
+            id: 12,
+            status: 'yoldadi'
+        }
+        h.innerHTML = obj8.id + ' id li sifarisin statusu: ' + obj8.status
+
+        const obj9 = {
+            yas: '10'
+        }
+        if (obj9.yas > 6 && obj9.yas <= 10) j.innerHTML = 'ibtidai sinifdedi'
+        else if (obj9.yas < 18) j.innerHTML = 'orta mektebdedi'
+        else j.innerHTML = 'unidedi'
+
+        const phone1 = {
+            brand: "iPhone 16",
+            price: 2500
+        };
+
+        const phone2 = {
+            brand: "Samsung S25",
+            price: 2200
+        };
+
+        if (phone1.price > phone2.price) {
+            k.innerHTML = phone1.brand + ' daha bahalidi'
+        }
+        else if (phone1.price < phone2.price) {
+            k.innerHTML = phone2.brand + ' daha bahalidi'
+        }
+        else {
+            k.innerHTML = 'Telefonlarin qiyməti eynidi'
+        }
+    </script>
+</body>
+
+</html>
